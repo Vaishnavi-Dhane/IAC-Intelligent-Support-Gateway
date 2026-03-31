@@ -1,0 +1,13 @@
+streamlit
+sentence-transformers
+scikit-learn
+numpy
+pyttsx3
+SpeechRecognition
+pyaudio
+transformers
+torch
+groq
+python-dotenv
+fastapi
+uvicorn
